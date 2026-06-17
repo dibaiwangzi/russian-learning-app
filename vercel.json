@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "rewrites": [{ "source": "/api/(.*)", "destination": "/api/$1" }],
+  "env": {
+    "DEEPSEEK_API_KEY": "@deepseek-api-key"
+  }
+}

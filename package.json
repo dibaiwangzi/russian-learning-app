@@ -1,0 +1,12 @@
+{
+  "name": "russian-learning-app",
+  "version": "1.0.0",
+  "description": "俄语学伴 — 面向中文母语者的俄语学习翻译工具",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["russian", "learning", "translation"],
+  "license": "MIT"
+}
